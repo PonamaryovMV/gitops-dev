@@ -1,0 +1,7 @@
+apiVersion: v2
+name: qa-ct-mgmt
+version: 0.1.0
+dependencies:
+  - name: main
+    version: 0.0.3
+    repository: oci://ghcr.io/ponamaryovmv/charts

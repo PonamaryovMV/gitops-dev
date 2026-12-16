@@ -1,0 +1,8 @@
+apiVersion: v2
+name: qa-ct-parent
+version: 0.2.0
+description: Родительский чарт ФП qa/ct (App-of-Apps уровня контура)
+dependencies:
+  - name: fp-parent
+    version: 0.2.0
+    repository: oci://ghcr.io/ponamaryovmv/charts
