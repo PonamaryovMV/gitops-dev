@@ -1,4 +1,4 @@
 main:
   container:
     registry: ghcr.io/ponamaryovmv
-    version: broken-tag-404
+    version: release-1-101
