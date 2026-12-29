@@ -5,3 +5,7 @@ dependencies:
   - name: main
     version: 0.0.3
     repository: oci://ghcr.io/ponamaryovmv/charts
+  - name: redis
+    version: 0.0.1
+    repository: oci://ghcr.io/ponamaryovmv/charts
+    condition: redis.enabled

@@ -2,7 +2,9 @@ global:
   automated_system: qa
   functional_system: ct
   appname: api
+  namespace: qa-ct-dev
   environment: dev
+  redisUser: qa-ct-user
 
 main:
   replicas: 1
@@ -12,3 +14,19 @@ main:
     - name: api
       port: 8080
       ingress: true
+  resources:
+    requests:
+      cpu: 10m
+      memory: 32Mi
+    limits:
+      memory: 64Mi
+
+redis:
+  enabled: true
+  port: 6379
+
+extraConfig:
+  enabled: true
+  data:
+    FEATURE_CACHE: "enabled"
+    CACHE_HOST: "qa-ct-api-redis:6379"

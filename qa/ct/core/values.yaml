@@ -5,7 +5,9 @@ global:
   automated_system: qa
   functional_system: ct
   appname: core
+  namespace: qa-ct-dev
   environment: dev
+  redisUser: qa-ct-user
 
 main:
   replicas: 1
@@ -15,3 +17,12 @@ main:
     - name: api
       port: 8080
       ingress: true
+
+redis:
+  enabled: false
+
+extraConfig:
+  enabled: true
+  data:
+    FEATURE_CACHE: "disabled"
+    UPSTREAM: "http://qa-ct-api-api:8080"

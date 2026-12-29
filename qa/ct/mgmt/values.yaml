@@ -5,6 +5,7 @@ global:
   automated_system: qa
   functional_system: ct
   appname: mgmt
+  namespace: qa-ct-dev
   environment: dev
 
 main:
@@ -15,3 +16,6 @@ main:
     - name: api
       port: 8080
       ingress: true
+
+redis:
+  enabled: false
