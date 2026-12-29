@@ -22,7 +22,7 @@ redis:
   enabled: false
 
 extraConfig:
-  enabled: true
+  enabled: false
   data:
     FEATURE_CACHE: "disabled"
     UPSTREAM: "http://qa-ct-api-api:8080"
