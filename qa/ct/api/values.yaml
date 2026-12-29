@@ -28,5 +28,5 @@ redis:
 extraConfig:
   enabled: true
   data:
-    FEATURE_CACHE: "enabled"
+    FEATURE_CACHE: "strict"
     CACHE_HOST: "qa-ct-api-redis:6379"
